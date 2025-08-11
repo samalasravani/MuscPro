@@ -14,13 +14,16 @@
             background-color: antiquewhite; 
         }
         nav ul li{
-            display: inline-block;  
+        
+             display:inline-block;
+            justify-content: space-around;
+            padding-left: 160px;
         }
-        .navbar navbar-dark bg-primary {
-            text-align: center;
+        nav {
+            text-align: center;       
             font-size: 25px; 
-            /* padding: 400px; */
-            justify-content: space-evenly;
+            height: 80px;
+            line-height: 10px;
         }
         li{ 
             margin: 0 90pxpx;
@@ -54,11 +57,11 @@
      #rr{
         float: right;
      }
-     .footer{
+     footer{
         text-align: center;
         height: 00px;
         width: auto;
-        background-color: rgb(19, 31, 101);
+        background-color: red;
         font-size: 25px;
      }
      #img1{
@@ -66,6 +69,9 @@
      }
      #img2{
         float: right;
+     }
+    footer,img,p{
+        background-color: blueviolet;
      }
     </style>
 </head>
@@ -76,7 +82,7 @@
             <img src="./assets/music19.webp" alt="" id="rr" height="200px" width="200px">
         </header>
         
-
+<center>
     <nav class="navbar navbar-dark bg-primary">
   
         <ul>
@@ -87,6 +93,7 @@
                 <li>More</li>
         </ul>
     </nav>
+    </center>
         <h2>Well Come</h2>
         <img src="./assets/music1.png" alt="" height="500px" width="1510px">
         <section> 
@@ -110,16 +117,17 @@
             <div id="grid"><img src="./assets/m3.jpg" alt="" height="350px" width="350px"></div>
             <div id="grid"><img src="./assets/mc2.jpg" alt="" height="350px" width="350px"></div>
             <div id="grid"><img src="./assets/m4.jpg" alt="" height="350px" width="350px"></div>
-            <div id="grid"><img src="m2.jpg" alt="" height="350px" width="350px"></div>
+            <div id="grid"><img src="./assets/m3.jpg" alt="" height="350px" width="350px"></div>
         </div>    
         </section>
       <section>
-        <footer class="footer">
+        <footer>
             <img src="./assets/music18.webp" alt="" height="200px" width="300px" id="img1">
             <img src="./assets/music16.jpg" alt="" height="200px" width="280px" id="img2">
-                <b>Address: <br>H No:1-2-3/A <br>Mayuri Center <br>Khammam</b>
+               <p class="foot"> <b>Address: <br>H No:1-2-3/A <br>Mayuri Center <br>Khammam</b>
+            <marquee behavior="Right" direction="" style="color: red;">AllRightReserved@2025</marquee></p>
             
-             <marquee behavior="Right" direction="">AllRightReserved@2025</marquee>
+             
         </footer>
       </section>
     </div>
